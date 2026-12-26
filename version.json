@@ -1,24 +1,24 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "channel": "stable",
   "publishedAt": "2026-12-26",
-  "homepage": "https://aka.doubaocdn.com/s/zR3jUCVVmT",
-  "releaseNotes": "GCLR Next 首个正式版本（青蓝主题）：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线账号、版本隔离；启动即检查 + 每 30 分钟检查官网版本清单（一致则静默、更新才提醒）；关于页保留原作者龙腾猫跃与社区冷瞳猫眼署名，并支持应用内多线程下载源代码；首次启动强制同意用户协议与免责声明（不同意退出）。",
+  "homepage": "https://aka.doubaocdn.com/s/jyUZ8Fihcy",
+  "releaseNotes": "下载中心整体重构：可下载原版游戏并同时排队多个任务（32 线程/任务、任务并行、聚合速度）、按游戏/模组/光影/其他四类分区；下载中随时暂停、继续、取消、重试；点任意版本弹出详情卡（发布时间/类型/Java/状态 + 全部加载器 + 已安装直接启动）；加载器补齐 Fabric、Quilt、Forge、NeoForge、Legacy Fabric、OptiFine 六种且每个加载器所有版本可选装；模组与光影接入 Modrinth 站内搜索下载；首次无 Java 可一键装 Temurin JRE 8/17/21/25；青蓝色主题与官网同步更新。",
   "minSystem": "Windows 10 1809+ / Linux x64 / Android 8+",
   "downloads": {
-    "win": "https://aka.doubaocdn.com/s/GYBe5omLJ8",
-    "linux_appimage": "https://aka.doubaocdn.com/s/WMBdR6DFpm",
-    "linux_deb": "https://aka.doubaocdn.com/s/TQaGreIKfP",
-    "linux_tar": "https://aka.doubaocdn.com/s/0rg8mtwAgt",
-    "apk": "https://aka.doubaocdn.com/s/VJPO5subZD",
-    "source": "https://aka.doubaocdn.com/s/E3yy9U6AiI"
+    "win": "https://aka.doubaocdn.com/s/BEJDW0jjtn",
+    "linux_appimage": "https://aka.doubaocdn.com/s/UN0cUd0AFv",
+    "linux_deb": "https://aka.doubaocdn.com/s/LD5TgZwBN9",
+    "linux_tar": "https://aka.doubaocdn.com/s/2pKtcfwXOb",
+    "apk": "https://aka.doubaocdn.com/s/pBg4IHBByt",
+    "source": "https://aka.doubaocdn.com/s/dz9gmWUPvq"
   },
   "sha256": {
-    "win": "6fa704f1f9aa51969280f2c185b22d4650d9ace99b73932186487cf63648d692",
-    "linux_appimage": "8be14ab8e90311301e155da8abb5c9552d7ee148be4ea8ed51f1158a76f4413b",
-    "linux_deb": "069ae030a701d9e8da526cca5212c1ac33fcc6038b842e90db0748509f26275e",
-    "linux_tar": "98e74fbbc3af9d7b51f18a08c41c38ee59cddae7bba3a156ab1a50499d45f70e",
-    "apk": "c8f02cd9f309778d1035263004972074a5b73dd5043467aae6b4885a9e828c66",
-    "source": "69744d3da0ed8c4f0ab6c2c208f22c53ee571665940829aaee2caa105eeb3083"
+    "win": "e073169b04046da530db85941fc20def690caed7b48c677137f13cd2621dd621",
+    "linux_appimage": "ca0dbc6b122058c63a0141f87c8b7ef73ab503a36cb6333fd420d75a25a8eaf2",
+    "linux_deb": "2a03cd65e9f10efc38d3b170a65c9ea1c9e7890c895e8ec897de2fc405d1ced0",
+    "linux_tar": "c1523a0d0ba516f80f1643383df0657ade0b550ad8f1e08cf9f361f9c9e1a5a3",
+    "apk": "e59cfbcd9bdec30c57e63d350639391facdc7fcf6c89e18707fd1264bbbe91b4",
+    "source": "a03c3882aeb8d90419bbc5707b668b5260fb122f1e9ff46acf2ae9aeae28a69c"
   }
 }
