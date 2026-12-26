@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GCLR Next — GWQ 工作室出品的 Minecraft 启动器</title>
+<meta name="description" content="GCLR Next 是由 GWQ 工作室开发的 Minecraft 启动器：原版全版本下载安装、Fabric 加载器、镜像加速、离线登录、官网版本清单自动更新检查。继承 Plain Craft Launcher 的交互传统，完整保留原作者龙腾猫跃与社区冷瞳猫眼的署名。" />
+<link rel="icon" href="https://aka.doubaocdn.com/s/SMzUnEcGkm" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <img src="https://aka.doubaocdn.com/s/tegD4DY5FJ" alt="GCLR Next" />
+      <span>GCLR <b>Next</b></span>
+    </a>
+    <nav>
+      <a href="#features">功能</a>
+      <a href="#screens">截图</a>
+      <a href="#download">下载</a>
+      <a href="#source">源代码</a>
+      <a href="#about">关于</a>
+    </nav>
+    <a class="nav-cta" href="#download">立即下载</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="pill">v<span id="ver-text">1.0.0</span> · 正式版 · GWQ 工作室</div>
+        <h1>启动你的<br /><em>方块世界</em></h1>
+        <p class="lead">GCLR Next 是一款轻量、透明的 Minecraft 启动器：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线登录、版本隔离，以及基于官网版本清单的自动更新检查。</p>
+        <div class="hero-btns">
+          <a class="btn primary" id="btn-win" href="https://aka.doubaocdn.com/s/NWjATqhKRa">下载 Windows 安装包</a>
+          <a class="btn" href="#download">其他平台</a>
+          <a class="btn ghost" href="#source">查看源代码</a>
+        </div>
+        <div class="hero-meta">
+          <span>Windows 10 / 11 安装程序</span>
+          <span>Linux AppImage / deb / tar.gz</span>
+          <span>Android APK</span>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img class="shot" src="https://aka.doubaocdn.com/s/GAEihWTZg0" alt="GCLR Next 首页截图" />
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <h2 class="sec-title">功能</h2>
+    <p class="sec-sub">该有的功能都有，且全部在软件内完成，不跳浏览器。</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">▦</div>
+        <h3>全版本下载安装</h3>
+        <p>从官方或 BMCLAPI 镜像获取 Minecraft 全版本清单，自动安装客户端 jar、运行库、资源文件与 natives，支持版本隔离。</p>
+      </div>
+      <div class="card">
+        <div class="ico">⛏</div>
+        <h3>Fabric 加载器</h3>
+        <p>选择已安装的原版版本，一键安装 Fabric Loader，模组环境就绪。Forge / NeoForge 支持列入后续版本计划。</p>
+      </div>
+      <div class="card">
+        <div class="ico">⚡</div>
+        <h3>镜像加速下载</h3>
+        <p>内置 BMCLAPI 镜像映射，多线程并发下载、断点续传、失败重试，国内外网络都能跑满带宽。</p>
+      </div>
+      <div class="card">
+        <div class="ico">↻</div>
+        <h3>官网版本清单更新检查</h3>
+        <p>启动时与每 30 分钟访问官网 version.json 比对版本号：<b>一致则静默</b>，不一致才提醒更新。</p>
+      </div>
+      <div class="card">
+        <div class="ico">⇩</div>
+        <h3>应用内下载源代码</h3>
+        <p>关于页点击「查看源代码」，软件内多线程分段高速下载完整源码包，实时显示速度、进度与 SHA256 校验结果。</p>
+      </div>
+      <div class="card">
+        <div class="ico">✓</div>
+        <h3>协议强制确认</h3>
+        <p>首次启动展示完整用户协议与免责声明，必须勾选同意才能游玩；选择「不同意」程序立即退出。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" class="section">
+    <h2 class="sec-title">界面截图</h2>
+    <p class="sec-sub">真实运行截图（Windows / Linux 同一套界面），Minecraft 方块美学 + GCL 深色视觉体系。</p>
+    <div class="shots">
+      <figure><img src="https://aka.doubaocdn.com/s/WGTUZSZDEg" alt="版本中心" /><figcaption>版本中心：全版本列表与一键安装</figcaption></figure>
+      <figure><img src="https://aka.doubaocdn.com/s/8hCEhLd2qd" alt="下载中心" /><figcaption>下载中心：原版、Fabric 与常用资源</figcaption></figure>
+      <figure><img src="https://aka.doubaocdn.com/s/mbcg2Co55h" alt="设置" /><figcaption>设置：目录、Java、内存、下载源与更新</figcaption></figure>
+      <figure><img src="https://aka.doubaocdn.com/s/fKwhwPdJmb" alt="关于" /><figcaption>关于：署名、源码下载与免责声明</figcaption></figure>
+    </div>
+    <div class="shots mobile-shots">
+      <figure><img src="https://aka.doubaocdn.com/s/ObNWRD71PN" alt="手机端首页" /><figcaption>手机端 · 首页与更新检查</figcaption></figure>
+      <figure><img src="https://aka.doubaocdn.com/s/qgRTE3ipMs" alt="手机端版本列表" /><figcaption>手机端 · 版本列表</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="download" class="section">
+    <h2 class="sec-title">下载</h2>
+    <p class="sec-sub">全部为官方构建产物，同一版本号；下载后可在「关于」页核对版本。</p>
+    <div class="dl-grid">
+      <div class="dl-card">
+        <div class="dl-head"><span class="os">Windows</span><span class="tag">推荐</span></div>
+        <div class="dl-name">GCLR-Next-Setup-<span class="v">1.0.0</span>.exe</div>
+        <p>NSIS 安装程序：可选安装目录、创建桌面与开始菜单快捷方式、可卸载。</p>
+        <a class="btn primary block" href="https://aka.doubaocdn.com/s/NWjATqhKRa">下载安装包</a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-head"><span class="os">Linux · AppImage</span></div>
+        <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>-x86_64.AppImage</div>
+        <p>免安装单文件，<code>chmod +x</code> 后直接运行，适用于大多数发行版。</p>
+        <a class="btn block" href="https://aka.doubaocdn.com/s/CdUOPdyMCv">下载 AppImage</a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-head"><span class="os">Linux · DEB</span></div>
+        <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>-amd64.deb</div>
+        <p>Debian / Ubuntu / 深度等基于 apt 的系统，双击或用 <code>dpkg -i</code> 安装。</p>
+        <a class="btn block" href="https://aka.doubaocdn.com/s/bLTQPrYRF4">下载 DEB</a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-head"><span class="os">Linux · tar.gz</span></div>
+        <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>-x64.tar.gz</div>
+        <p>通用压缩包，解压即用，适合无包管理器或自建环境的用户。</p>
+        <a class="btn block" href="https://aka.doubaocdn.com/s/9eETySsNmL">下载 tar.gz</a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-head"><span class="os">Android</span><span class="tag">手机端</span></div>
+        <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>.apk</div>
+        <p>手机端查看版本清单、官网公告与协议（游戏启动仍需桌面端）。</p>
+        <a class="btn block" href="https://aka.doubaocdn.com/s/OTI4eFUKrG">下载 APK</a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-head"><span class="os">源代码</span><span class="tag">Apache-2.0</span></div>
+        <div class="dl-name">GCLR-Next-source-<span class="v">1.0.0</span>.zip</div>
+        <p>完整工程源码，可在启动器「关于 → 查看源代码」内高速下载。</p>
+        <a class="btn block" href="https://aka.doubaocdn.com/s/5kfssT8WLn">下载源代码</a>
+      </div>
+    </div>
+    <p class="dl-note">Windows 10 1809 及以上 / Linux x64 / Android 8.0 及以上。安装程序未做代码签名，首次运行时如遇 SmartScreen 提示，请选择「更多信息 → 仍要运行」。</p>
+  </section>
+
+  <section id="source" class="section">
+    <h2 class="sec-title">源代码</h2>
+    <p class="sec-sub">开源、可审计。除网页下载外，启动器内「查看源代码」会在软件内多线程分段高速下载，并校验 SHA256。</p>
+    <div class="src-box">
+      <div class="src-row"><span>源码包</span><b>GCLR-Next-source-1.0.0.zip</b></div>
+      <div class="src-row"><span>版本</span><b id="src-version">1.0.0</b></div>
+      <div class="src-row"><span>SHA256</span><b style="font-family:Consolas,monospace;font-size:11.5px;word-break:break-all">063b0ce19ae4d2ee9f2f919a08dfedfc4400d97db611c9164c7c88915cfb22c4</b></div>
+      <div class="src-row"><span>打包清单</span><a href="source.json">source.json</a></div>
+      <div class="src-row"><span>版本清单</span><a href="version.json">version.json</a></div>
+      <div class="src-row"><span>许可</span><b>Apache License 2.0</b>（继承上游 PCL2-Nex，保留原作者署名）</div>
+      <div class="src-actions">
+        <a class="btn primary" href="https://aka.doubaocdn.com/s/5kfssT8WLn" download>下载源代码</a>
+        <a class="btn ghost" href="version.json">查看版本清单 JSON</a>
+        <a class="btn ghost" href="https://github.com/GWQdm/gclr-next">GitHub 仓库</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2 class="sec-title">关于</h2>
+    <div class="about-grid">
+      <div class="card">
+        <h3>署名（原信息完整保留）</h3>
+        <ul class="credits">
+          <li><span>原作者 · Plain Craft Launcher</span><b>龙腾猫跃</b></li>
+          <li><span>社区开发与维护</span><b>冷瞳猫眼</b></li>
+          <li><span>上游开发组</span><b>PCL-Nex-Developer 开发组</b></li>
+          <li><span>本软件开发者</span><b>GWQ 工作室</b></li>
+        </ul>
+        <p class="legal">
+          Copyright © 龙腾猫跃 2016. All Rights Reserved.<br />
+          计算机软件著作权登记号：2020SR0875133<br />
+          违法违规行为举报投诉邮箱：hexdragon@vip.qq.com<br />
+          特别鸣谢：bangbang93（BMCLAPI）、MC百科、z0z0r4<br />
+          非 MINECRAFT 官方产品。未经 MOJANG 或 MICROSOFT 批准，也不与 MOJANG 或 MICROSOFT 关联。
+        </p>
+      </div>
+      <div class="card">
+        <h3>免责声明与最终解释权</h3>
+        <p class="legal warn">本软件按“现状”免费提供。因使用或无法使用本软件造成的任何财产损失、数据丢失或损坏、存档损坏、账号封禁、设备损坏、利润损失或第三方索赔，<b>GWQ 工作室均不承担任何责任</b>。在法律允许的最大范围内，GWQ 工作室的赔偿责任总额不超过您为获取本软件实际支付的费用（即 0 元）。<b>GWQ 工作室拥有本软件及本协议的最终解释权。</b></p>
+      </div>
+    </div>
+
+    <details class="terms">
+      <summary>用户协议、免责声明与隐私说明（全文）</summary>
+      <div class="terms-body">
+        <h4>一、协议主体与适用范围</h4>
+        <p>本协议是您与 <b>GWQ 工作室</b>（GCLR Next 的开发与发布方）之间就下载、安装、启动及使用本软件所订立的具有约束力的协议。本软件为 Minecraft 第三方启动器，不是 MINECRAFT 官方产品。</p>
+        <h4>二、原作者与开源声明</h4>
+        <p>本软件继承 Plain Craft Launcher 系列的开源成果，原作者：<b>龙腾猫跃</b>；社区开发与维护：<b>冷瞳猫眼</b>；上游开发组：PCL-Nex-Developer。上述署名在客户端「关于」页面完整、显著保留，不得删除。</p>
+        <h4>三、GWQ 工作室免责条款</h4>
+        <p>1. 本软件按“现状”提供，不附带任何明示或默示担保。</p>
+        <p>2. 因使用或无法使用本软件导致的任何形式损失——包括但不限于财产损失、数据丢失或损坏、存档损坏、账号被封禁或丢失、设备损坏、利润损失、业务中断、第三方索赔——<b>GWQ 工作室均不承担任何责任</b>。</p>
+        <p>3. 本软件从 Mojang、BMCLAPI 等第三方服务器下载游戏文件，第三方服务的可用性、内容合法性与安全性由该第三方负责。</p>
+        <p>4. 用户应自行确保对 Minecraft 本体及任何模组、整合包、资源包拥有合法授权。</p>
+        <p>5. 在法律允许的最大范围内，GWQ 工作室的赔偿责任总额不超过用户实际支付的费用（本软件免费，即 0 元）。</p>
+        <h4>四、最终解释权</h4>
+        <p>本协议的解释、修改与更新权归 <b>GWQ 工作室</b> 所有，GWQ 工作室拥有本协议及本软件的最终解释权。协议更新后在官网与本软件内公示，继续使用即视为接受。</p>
+        <h4>五、用户行为规范</h4>
+        <p>不得利用本软件从事违反中华人民共和国法律法规及所在地法律的行为，不得传播违法信息、侵犯他人合法权益。</p>
+        <h4>六、更新与联网说明</h4>
+        <p>本软件在启动时以及运行期间每约 30 分钟访问一次官网版本清单（version.json），仅用于比对版本号；版本号一致时不弹出任何提示，仅当官网版本号更高时提醒更新。该请求不携带账号、存档或个人信息。</p>
+        <h4>七、隐私说明</h4>
+        <p>User Agent 中包含启动器名称与版本号，用于第三方镜像统计；除此之外不上传任何信息。账号信息仅保存在本机。</p>
+        <h4>八、协议的接受与拒绝</h4>
+        <p>必须逐条阅读并明确勾选同意后方可进行游戏操作；<b>不同意则点击“不同意（退出程序）”，软件立即退出。</b></p>
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <img src="https://aka.doubaocdn.com/s/tegD4DY5FJ" alt="logo" class="foot-logo" />
+      <span class="foot-name">GCLR Next</span>
+      <span class="foot-ver">v1.0.0</span>
+    </div>
+    <div class="foot-links">
+      <a href="version.json">version.json</a>
+      <a href="source.json">source.json</a>
+      <a href="#about">协议与免责声明</a>
+      <a href="#download">下载</a>
+      <a href="https://github.com/GWQdm/gclr-next">GitHub</a>
+    </div>
+    <p class="foot-copy">© 2026 GWQ 工作室 · 原作者 龙腾猫跃 · 社区 冷瞳猫眼 · 非 MINECRAFT 官方产品</p>
+  </div>
+</footer>
+
+<a class="totop" href="#top" title="回到顶部">↑</a>
+<script src="site.js"></script>
+</body>
+</html>
