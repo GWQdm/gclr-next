@@ -36,7 +36,7 @@
         <h1>启动你的<br /><em>方块世界</em></h1>
         <p class="lead">GCLR Next 是一款轻量、透明的 Minecraft 启动器：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线登录、版本隔离，以及基于官网版本清单的自动更新检查。</p>
         <div class="hero-btns">
-          <a class="btn primary" id="btn-win" href="https://aka.doubaocdn.com/s/NWjATqhKRa">下载 Windows 安装包</a>
+          <a class="btn primary" id="btn-win" data-dl="win" href="https://aka.doubaocdn.com/s/UDorK5Nus0">下载 Windows 安装包</a>
           <a class="btn" href="#download">其他平台</a>
           <a class="btn ghost" href="#source">查看源代码</a>
         </div>
@@ -112,37 +112,37 @@
         <div class="dl-head"><span class="os">Windows</span><span class="tag">推荐</span></div>
         <div class="dl-name">GCLR-Next-Setup-<span class="v">1.0.0</span>.exe</div>
         <p>NSIS 安装程序：可选安装目录、创建桌面与开始菜单快捷方式、可卸载。</p>
-        <a class="btn primary block" href="https://aka.doubaocdn.com/s/NWjATqhKRa">下载安装包</a>
+        <a class="btn primary block" data-dl="win" href="https://aka.doubaocdn.com/s/UDorK5Nus0">下载安装包</a>
       </div>
       <div class="dl-card">
         <div class="dl-head"><span class="os">Linux · AppImage</span></div>
         <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>-x86_64.AppImage</div>
         <p>免安装单文件，<code>chmod +x</code> 后直接运行，适用于大多数发行版。</p>
-        <a class="btn block" href="https://aka.doubaocdn.com/s/CdUOPdyMCv">下载 AppImage</a>
+        <a class="btn block" data-dl="linux_appimage" href="https://aka.doubaocdn.com/s/rWd06kYqbi">下载 AppImage</a>
       </div>
       <div class="dl-card">
         <div class="dl-head"><span class="os">Linux · DEB</span></div>
         <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>-amd64.deb</div>
         <p>Debian / Ubuntu / 深度等基于 apt 的系统，双击或用 <code>dpkg -i</code> 安装。</p>
-        <a class="btn block" href="https://aka.doubaocdn.com/s/bLTQPrYRF4">下载 DEB</a>
+        <a class="btn block" data-dl="linux_deb" href="https://aka.doubaocdn.com/s/KMwZzrWJrC">下载 DEB</a>
       </div>
       <div class="dl-card">
         <div class="dl-head"><span class="os">Linux · tar.gz</span></div>
         <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>-x64.tar.gz</div>
         <p>通用压缩包，解压即用，适合无包管理器或自建环境的用户。</p>
-        <a class="btn block" href="https://aka.doubaocdn.com/s/9eETySsNmL">下载 tar.gz</a>
+        <a class="btn block" data-dl="linux_tar" href="https://aka.doubaocdn.com/s/G60sCUcJ0r">下载 tar.gz</a>
       </div>
       <div class="dl-card">
         <div class="dl-head"><span class="os">Android</span><span class="tag">手机端</span></div>
         <div class="dl-name">GCLR-Next-<span class="v">1.0.0</span>.apk</div>
         <p>手机端查看版本清单、官网公告与协议（游戏启动仍需桌面端）。</p>
-        <a class="btn block" href="https://aka.doubaocdn.com/s/OTI4eFUKrG">下载 APK</a>
+        <a class="btn block" data-dl="apk" href="https://aka.doubaocdn.com/s/On9Ns7h9uG">下载 APK</a>
       </div>
       <div class="dl-card">
         <div class="dl-head"><span class="os">源代码</span><span class="tag">Apache-2.0</span></div>
         <div class="dl-name">GCLR-Next-source-<span class="v">1.0.0</span>.zip</div>
         <p>完整工程源码，可在启动器「关于 → 查看源代码」内高速下载。</p>
-        <a class="btn block" href="https://aka.doubaocdn.com/s/5kfssT8WLn">下载源代码</a>
+        <a class="btn block" id="src-dl" href="https://aka.doubaocdn.com/s/wt5PdwQOjK">下载源代码</a>
       </div>
     </div>
     <p class="dl-note">Windows 10 1809 及以上 / Linux x64 / Android 8.0 及以上。安装程序未做代码签名，首次运行时如遇 SmartScreen 提示，请选择「更多信息 → 仍要运行」。</p>
@@ -154,12 +154,12 @@
     <div class="src-box">
       <div class="src-row"><span>源码包</span><b>GCLR-Next-source-1.0.0.zip</b></div>
       <div class="src-row"><span>版本</span><b id="src-version">1.0.0</b></div>
-      <div class="src-row"><span>SHA256</span><b style="font-family:Consolas,monospace;font-size:11.5px;word-break:break-all">063b0ce19ae4d2ee9f2f919a08dfedfc4400d97db611c9164c7c88915cfb22c4</b></div>
+      <div class="src-row"><span>SHA256</span><b id="src-sha" style="font-family:Consolas,monospace;font-size:11.5px;word-break:break-all">见 source.json</b></div>
       <div class="src-row"><span>打包清单</span><a href="source.json">source.json</a></div>
       <div class="src-row"><span>版本清单</span><a href="version.json">version.json</a></div>
       <div class="src-row"><span>许可</span><b>Apache License 2.0</b>（继承上游 PCL2-Nex，保留原作者署名）</div>
       <div class="src-actions">
-        <a class="btn primary" href="https://aka.doubaocdn.com/s/5kfssT8WLn" download>下载源代码</a>
+        <a class="btn primary" id="src-dl2" href="https://aka.doubaocdn.com/s/wt5PdwQOjK" download>下载源代码</a>
         <a class="btn ghost" href="version.json">查看版本清单 JSON</a>
         <a class="btn ghost" href="https://github.com/GWQdm/gclr-next">GitHub 仓库</a>
       </div>
