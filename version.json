@@ -3,22 +3,22 @@
   "channel": "stable",
   "publishedAt": "2026-12-26",
   "homepage": "https://aka.doubaocdn.com/s/qvoXSIdUqf",
-  "releaseNotes": "GCLR Next 首个正式版本：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线账号、版本隔离；启动时与每 30 分钟检查官网版本清单（一致则静默、更新才提醒）；关于页保留原作者龙腾猫跃与社区冷瞳猫眼署名，并支持应用内多线程下载源代码；首次启动强制同意用户协议与免责声明（不同意退出）。",
+  "releaseNotes": "GCLR Next 首个正式版本：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线账号、版本隔离；启动即检查 + 每 30 分钟检查官网版本清单（一致则静默、更新才提醒）；关于页保留原作者龙腾猫跃与社区冷瞳猫眼署名，并支持应用内多线程下载源代码；首次启动强制同意用户协议与免责声明（不同意退出）。",
   "minSystem": "Windows 10 1809+ / Linux x64 / Android 8+",
   "downloads": {
-    "win": "https://aka.doubaocdn.com/s/UDorK5Nus0",
-    "linux_appimage": "https://aka.doubaocdn.com/s/rWd06kYqbi",
-    "linux_deb": "https://aka.doubaocdn.com/s/KMwZzrWJrC",
-    "linux_tar": "https://aka.doubaocdn.com/s/G60sCUcJ0r",
-    "apk": "https://aka.doubaocdn.com/s/On9Ns7h9uG",
-    "source": "https://aka.doubaocdn.com/s/wt5PdwQOjK"
+    "win": "https://aka.doubaocdn.com/s/u39TAXN5Qr",
+    "linux_appimage": "https://aka.doubaocdn.com/s/CqiVkGJin7",
+    "linux_deb": "https://aka.doubaocdn.com/s/v30SxbCsKl",
+    "linux_tar": "https://aka.doubaocdn.com/s/eU3G9lBotf",
+    "apk": "https://aka.doubaocdn.com/s/9bRyJI88cg",
+    "source": "https://aka.doubaocdn.com/s/XsbKY5rkez"
   },
   "sha256": {
-    "win": "370cde1679d9182dd49a5825c6dcec348bb676e09b3feb0fb2a4bff1a64933d5",
-    "linux_appimage": "63a33cc2baa32574faaf978be49bf63a0bdf548e6e3824408b454fb04d7a5080",
-    "linux_deb": "b4d2c1fcf8becceee621308aec192c1dbf2e0d391566f3a3f3a3bf40f837de25",
-    "linux_tar": "5fea98af238660b9727fd2368b576d85a7c9757be343a1015283923cb4cc4b6f",
-    "apk": "cd68734694a5041f813f6abc06d88d8c1edf37d22407fae0a0270e763795e50e",
-    "source": "ca60874301802d1a733dff13fa8e1434a61524db263e6e2a8421a55aa2c4c86d"
+    "win": "fab39b1d61d8f897a5fbde4b750c5cced986183f850aa01fd594b7d853e95ea6",
+    "linux_appimage": "1562a73fc62c23b92931a4c32e072d1c8ccc92b8ba93ba47c8fdd7dca6db3771",
+    "linux_deb": "43ce35dc1998797bd2dde65a3a1161abaddc176e8f36232b8d4284c847f241f9",
+    "linux_tar": "7aad1921ab8aa1d09f70df33090013a891dd4fa222fd112c0b4b1a063385594b",
+    "apk": "6fe05ac53316cc043b893b8315b21f0b7a84c273c7c55ae384d4328b34acedb5",
+    "source": "1cee831eb33d37192322d514ce718af1ff79a8d43ddc3c079994c7192dc07384"
   }
 }
