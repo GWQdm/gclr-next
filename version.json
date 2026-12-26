@@ -2,23 +2,23 @@
   "version": "1.0.0",
   "channel": "stable",
   "publishedAt": "2026-12-26",
-  "homepage": "https://aka.doubaocdn.com/s/qvoXSIdUqf",
-  "releaseNotes": "GCLR Next 首个正式版本：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线账号、版本隔离；启动即检查 + 每 30 分钟检查官网版本清单（一致则静默、更新才提醒）；关于页保留原作者龙腾猫跃与社区冷瞳猫眼署名，并支持应用内多线程下载源代码；首次启动强制同意用户协议与免责声明（不同意退出）。",
+  "homepage": "https://aka.doubaocdn.com/s/zR3jUCVVmT",
+  "releaseNotes": "GCLR Next 首个正式版本（青蓝主题）：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线账号、版本隔离；启动即检查 + 每 30 分钟检查官网版本清单（一致则静默、更新才提醒）；关于页保留原作者龙腾猫跃与社区冷瞳猫眼署名，并支持应用内多线程下载源代码；首次启动强制同意用户协议与免责声明（不同意退出）。",
   "minSystem": "Windows 10 1809+ / Linux x64 / Android 8+",
   "downloads": {
-    "win": "https://aka.doubaocdn.com/s/u39TAXN5Qr",
-    "linux_appimage": "https://aka.doubaocdn.com/s/CqiVkGJin7",
-    "linux_deb": "https://aka.doubaocdn.com/s/v30SxbCsKl",
-    "linux_tar": "https://aka.doubaocdn.com/s/eU3G9lBotf",
-    "apk": "https://aka.doubaocdn.com/s/9bRyJI88cg",
-    "source": "https://aka.doubaocdn.com/s/XsbKY5rkez"
+    "win": "https://aka.doubaocdn.com/s/GYBe5omLJ8",
+    "linux_appimage": "https://aka.doubaocdn.com/s/WMBdR6DFpm",
+    "linux_deb": "https://aka.doubaocdn.com/s/TQaGreIKfP",
+    "linux_tar": "https://aka.doubaocdn.com/s/0rg8mtwAgt",
+    "apk": "https://aka.doubaocdn.com/s/VJPO5subZD",
+    "source": "https://aka.doubaocdn.com/s/E3yy9U6AiI"
   },
   "sha256": {
-    "win": "fab39b1d61d8f897a5fbde4b750c5cced986183f850aa01fd594b7d853e95ea6",
-    "linux_appimage": "1562a73fc62c23b92931a4c32e072d1c8ccc92b8ba93ba47c8fdd7dca6db3771",
-    "linux_deb": "43ce35dc1998797bd2dde65a3a1161abaddc176e8f36232b8d4284c847f241f9",
-    "linux_tar": "7aad1921ab8aa1d09f70df33090013a891dd4fa222fd112c0b4b1a063385594b",
-    "apk": "6fe05ac53316cc043b893b8315b21f0b7a84c273c7c55ae384d4328b34acedb5",
-    "source": "1cee831eb33d37192322d514ce718af1ff79a8d43ddc3c079994c7192dc07384"
+    "win": "6fa704f1f9aa51969280f2c185b22d4650d9ace99b73932186487cf63648d692",
+    "linux_appimage": "8be14ab8e90311301e155da8abb5c9552d7ee148be4ea8ed51f1158a76f4413b",
+    "linux_deb": "069ae030a701d9e8da526cca5212c1ac33fcc6038b842e90db0748509f26275e",
+    "linux_tar": "98e74fbbc3af9d7b51f18a08c41c38ee59cddae7bba3a156ab1a50499d45f70e",
+    "apk": "c8f02cd9f309778d1035263004972074a5b73dd5043467aae6b4885a9e828c66",
+    "source": "69744d3da0ed8c4f0ab6c2c208f22c53ee571665940829aaee2caa105eeb3083"
   }
 }
