@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "channel": "stable",
+  "publishedAt": "2026-12-26",
+  "homepage": "https://gwqdm.github.io/gclr-next/",
+  "releaseNotes": "GCLR Next 首个正式版本：原版全版本下载安装、Fabric 加载器、BMCLAPI 镜像加速、离线账号、版本隔离；启动时与每 30 分钟检查官网版本清单（一致则静默、更新才提醒）；关于页保留原作者龙腾猫跃与社区冷瞳猫眼署名，并支持应用内多线程下载源代码；首次启动强制同意用户协议与免责声明（不同意退出）。",
+  "minSystem": "Windows 10 1809+ / Linux x64 / Android 8+",
+  "downloads": {
+    "win": "https://aka.doubaocdn.com/s/NWjATqhKRa",
+    "linux_appimage": "https://aka.doubaocdn.com/s/CdUOPdyMCv",
+    "linux_deb": "https://aka.doubaocdn.com/s/bLTQPrYRF4",
+    "linux_tar": "https://aka.doubaocdn.com/s/9eETySsNmL",
+    "apk": "https://aka.doubaocdn.com/s/OTI4eFUKrG",
+    "source": "https://aka.doubaocdn.com/s/5kfssT8WLn"
+  },
+  "sha256": {
+    "win": "4213b675e22b627ade6878686e460d40038aefbec144fdb98371f782f459a962",
+    "linux_appimage": "ba354c560c6e153f3cede0b34eba08bc156c766788ea91fe0f0d26f66183df1c",
+    "linux_deb": "da13585fa5b2719cb18134951f4cbf87803ed47635b0aa6719524fc2530b70f2",
+    "linux_tar": "1cc783ce1742e84efe1d2fa94ebbe994a0dc4863dd29e0ae6179c0dc4a7fdc67",
+    "apk": "0d49a98439680d0f94d24fb2d132a71e30985a4a628cb7b1354554a1ad83d7dc",
+    "source": "063b0ce19ae4d2ee9f2f919a08dfedfc4400d97db611c9164c7c88915cfb22c4"
+  }
+}
